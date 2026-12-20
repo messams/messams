@@ -1,6 +1,6 @@
 # >_ This Is Mohamed Essam
 
-> ### >_ Software Engineer | Next.js & Flutter Developer | Passionate about Full Stack & AI Solutions
+> ### >_ Software Engineer | Full-Stack Web (Next.js, TypeScript, PostgreSQL) & Cross-Platform Mobile (Flutter, React Native)
 
 ## >_Learn JavaScript with Scrimba
 
